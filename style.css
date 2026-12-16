@@ -1,8 +1,9 @@
+/* CHALIN Selina */
 #CHALIN {
   border: 6px solid transparent;
   color: white;
   background:
-    linear-gradient(#555555, #555555) padding-box,                                          /* intérieur gris */
+    linear-gradient(#9a9a9a, #9a9a9a) padding-box,                                          /* intérieur gris */
     radial-gradient(circle, white 2.5px, transparent 3px) 0 0      / 12px 6px repeat-x border-box,  /* points en haut */
     radial-gradient(circle, white 2.5px, transparent 3px) 0 100%   / 12px 6px repeat-x border-box,  /* points en bas */
     radial-gradient(circle, white 2.5px, transparent 3px) 0 0      / 6px 12px repeat-y border-box,  /* points à gauche */
